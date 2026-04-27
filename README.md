@@ -1,3 +1,7 @@
+[![Go Report Card](https://goreportcard.com/badge/github.com/PhillDev-coder256/lync)](https://goreportcard.com/report/github.com/PhillDev-coder256/lync)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Go Reference](https://pkg.go.dev/badge/github.com/PhillDev-coder256/lync.svg)](https://pkg.go.dev/github.com/PhillDev-coder256/lync)
+
 # Lynx: High-Performance Postgres-to-Websocket Sync Engine
 
 Lynx is a low-latency Change Data Capture (CDC) engine written in Go. It streams database changes directly from the PostgreSQL Write-Ahead Log (WAL) to frontend clients via WebSockets in sub-millisecond time.

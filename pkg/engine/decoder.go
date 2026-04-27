@@ -1,5 +1,4 @@
 package engine
-package engine
 
 import (
 	"encoding/json"
@@ -28,7 +27,7 @@ func CreatePayload(action string, table string, data map[string]interface{}) []b
 		"action":    action,
 		"table":     table,
 		"data":      data,
-		"timestamp":  "now", // You can add actual time here
+		"timestamp": "now", // You may add actual time here
 	}
 	bytes, _ := json.Marshal(payload)
 	return bytes

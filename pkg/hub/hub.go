@@ -1,10 +1,9 @@
 package hub
-package hub
 
 import (
+	"github.com/gorilla/websocket"
 	"log"
 	"sync"
-	"github.com/gorilla/websocket"
 )
 
 type BroadcastPayload struct {
